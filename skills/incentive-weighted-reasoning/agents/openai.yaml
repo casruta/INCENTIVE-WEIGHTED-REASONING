@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incentive Weighted Reasoning"
+  short_description: "Check a writing hypothesis against independent evidence"
+  default_prompt: "Use $incentive-weighted-reasoning to test my thesis, check the sources and suggest the strongest wording the evidence supports."
